@@ -1,0 +1,32 @@
+{
+    "name": "mindshelf",
+    "version": "0.0.0",
+    "private": true,
+    "description": "Tasks, lists and notes on one connected shelf.",
+    "license": "MIT",
+    "type": "module",
+    "engines": {
+        "node": ">=22.22.0"
+    },
+    "workspaces": [
+        "client",
+        "server"
+    ],
+    "scripts": {
+        "dev": "concurrently -n server,client -c green,cyan \"npm run dev -w server\" \"npm run dev -w client\"",
+        "build": "npm run build -w client",
+        "lint": "eslint .",
+        "test": "npm test -w server",
+        "prepare": "husky || true"
+    },
+    "devDependencies": {
+        "@commitlint/cli": "^21.3.0",
+        "@commitlint/config-conventional": "^21.3.0",
+        "@eslint/js": "^10.0.1",
+        "concurrently": "^10.1.0",
+        "eslint": "^10.17.0",
+        "eslint-plugin-react-hooks": "^7.1.1",
+        "globals": "^17.15.1",
+        "husky": "^9.1.7"
+    }
+}
