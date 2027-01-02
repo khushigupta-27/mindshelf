@@ -1,6 +1,6 @@
 {
     "name": "mindshelf",
-    "version": "0.0.0",
+    "version": "0.1.0",
     "private": true,
     "description": "Tasks, lists and notes on one connected shelf.",
     "license": "MIT",
